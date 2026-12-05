@@ -1,6 +1,6 @@
 # NCViewer
 
-Lightweight, portable image viewer and image processing toolkit for Windows 10 and 11 (x64).
+Lightweight, portable image viewer and image processing toolkit for Windows 7/10/11 (x64).
 
 NCViewer is freeware and does not require registration or a subscription.
 
