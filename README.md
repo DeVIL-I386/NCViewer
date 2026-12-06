@@ -12,7 +12,7 @@ This repository is used for binary releases only. The application's own source c
 
 ## Downloads
 
-The latest version is available in the Releases section.
+The latest version is available in the [Releases](https://github.com/DeVIL-I386/NCViewer/releases/latest) section.
 
 - Portable version
 - Windows installer
@@ -43,7 +43,7 @@ Dieses Repository dient ausschließlich der Veröffentlichung von Binärdateien.
 
 ## Downloads
 
-Die neueste Version ist im Bereich „Releases“ verfügbar.
+Die neueste Version ist im Bereich „[Releases](https://github.com/DeVIL-I386/NCViewer/releases/latest)“ verfügbar.
 
 - Portable Version
 - Windows-Installationsprogramm
