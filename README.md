@@ -1,3 +1,5 @@
+## 🇬🇧 English
+
 # NCViewer
 
 Lightweight, portable image viewer and image processing toolkit for Windows 7/10/11 (x64).
@@ -21,3 +23,8 @@ The latest version is available in the Releases section.
 https://notcompatible.li
 
 Visit the official website for screenshots, documentation and additional information.
+
+---
+
+## 🇩🇪 Deutsch
+NCViewer – Kompakter und leistungsfähiger Bildbetrachter für Windows.
