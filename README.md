@@ -10,6 +10,8 @@ This repository is used for binary releases only. The application's own source c
 
 <img width="838" height="559" alt="NCViewer-01dd84fe4a2305f1-14908-1_vergleich" src="https://github.com/user-attachments/assets/732a89e2-aea6-4a6c-815f-20d1f156e20b" />
 
+
+<br><br>
 ## Downloads
 
 The latest version is available in the [Releases](https://github.com/DeVIL-I386/NCViewer/releases/latest) section.
@@ -18,6 +20,8 @@ The latest version is available in the [Releases](https://github.com/DeVIL-I386/
 - Windows installer
 - Optional codec extensions, when available
 
+
+<br><br>
 ## Official website
 
 https://notcompatible.li
@@ -41,6 +45,8 @@ Dieses Repository dient ausschließlich der Veröffentlichung von Binärdateien.
 
 <img width="838" height="559" alt="NCViewer-01dd8536c62e183b-17816-1_optimiert" src="https://github.com/user-attachments/assets/0f0a6897-2064-4f1e-a969-d402c1266391" />
 
+
+<br><br>
 ## Downloads
 
 Die neueste Version ist im Bereich „[Releases](https://github.com/DeVIL-I386/NCViewer/releases/latest)“ verfügbar.
@@ -49,6 +55,8 @@ Die neueste Version ist im Bereich „[Releases](https://github.com/DeVIL-I386/N
 - Windows-Installationsprogramm
 - Optionale Codec-Erweiterungen, sofern verfügbar
 
+
+<br><br>
 ## Offizielle Webseite
 
 https://notcompatible.li
