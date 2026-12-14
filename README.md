@@ -8,6 +8,7 @@ NCViewer is freeware and does not require registration or a subscription.
 
 This repository is used for binary releases only. The application's own source code is not publicly available.
 
+<img width="834" height="734" alt="capture_024_13122026_225021_optimiert" src="https://github.com/user-attachments/assets/d837bf2f-691c-4fa8-9558-429e65431f61" />
 <img width="838" height="559" alt="NCViewer-01dd84fe4a2305f1-14908-1_vergleich" src="https://github.com/user-attachments/assets/732a89e2-aea6-4a6c-815f-20d1f156e20b" />
 
 
@@ -42,6 +43,8 @@ Schlanker, portabler Bildbetrachter und Werkzeugpaket zur Bildverarbeitung für 
 NCViewer ist Freeware und erfordert weder eine Registrierung noch ein Abonnement.
 
 Dieses Repository dient ausschließlich der Veröffentlichung von Binärdateien. Der programmeigene Quellcode ist nicht öffentlich verfügbar.
+
+<img width="834" height="734" alt="capture_023_13122026_224922_optimiert" src="https://github.com/user-attachments/assets/44220c1a-da87-4658-824a-a6fc312c2b9d" />
 
 <img width="838" height="559" alt="NCViewer-01dd8536c62e183b-17816-1_optimiert" src="https://github.com/user-attachments/assets/0f0a6897-2064-4f1e-a969-d402c1266391" />
 
