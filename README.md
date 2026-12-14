@@ -2,11 +2,13 @@
 
 # NCViewer
 
-Lightweight, portable image viewer and image processing toolkit for Windows 7/10/11 (x64).
+NCViewer is a fast, compact and portable image viewer for Windows 7/10/11 (x64) with integrated image editing, photo management, face detection, duplicate image detection, exposure fusion and batch conversion.
 
-NCViewer is freeware and does not require registration or a subscription.
+Key features include native 16-bit-per-channel image processing, ICC color management, true 10-bit SDR display output, the Save2Web image optimization tool and the integrated NCCommander file manager.
 
-This repository is used for binary releases only. The application's own source code is not publicly available.
+NCViewer is freeware and may be used free of charge for both personal and commercial purposes. No registration or subscription is required.
+
+This repository is exclusively intended for the distribution of binary releases. The application's own source code is not publicly available.
 
 <img width="834" height="734" alt="capture_024_13122026_225021_optimiert" src="https://github.com/user-attachments/assets/d837bf2f-691c-4fa8-9558-429e65431f61" />
 <img width="838" height="559" alt="NCViewer-01dd84fe4a2305f1-14908-1_vergleich" src="https://github.com/user-attachments/assets/732a89e2-aea6-4a6c-815f-20d1f156e20b" />
@@ -38,9 +40,11 @@ Visit the official website for screenshots, documentation and additional informa
 
 # NCViewer
 
-Schlanker, portabler Bildbetrachter und Werkzeugpaket zur Bildverarbeitung für Windows 7/10/11 (x64).
+NCViewer ist ein schneller, kompakter und portabler Bildbetrachter für Windows 7/10/11 (x64) mit integrierter Bildbearbeitung, Fotoverwaltung, Gesichtserkennung, Duplikatsuche, Belichtungsfusion und Stapelkonvertierung.
 
-NCViewer ist Freeware und erfordert weder eine Registrierung noch ein Abonnement.
+Zu den besonderen Funktionen gehören die native Bildverarbeitung mit 16 Bit pro Farbkanal, ICC-Farbmanagement, echte 10-Bit-SDR-Bildschirmausgabe, das Bildoptimierungswerkzeug Save2Web sowie der integrierte Dateimanager NCCommander.
+
+NCViewer ist Freeware und darf sowohl privat als auch gewerblich kostenlos verwendet werden. Eine Registrierung oder ein Abonnement ist nicht erforderlich.
 
 Dieses Repository dient ausschließlich der Veröffentlichung von Binärdateien. Der programmeigene Quellcode ist nicht öffentlich verfügbar.
 
