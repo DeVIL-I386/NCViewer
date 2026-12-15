@@ -10,7 +10,7 @@ NCViewer is freeware and may be used free of charge for both personal and commer
 
 This repository is exclusively intended for the distribution of binary releases. The application's own source code is not publicly available.
 
-<img width="834" height="734" alt="capture_024_13122026_225021_optimiert" src="https://github.com/user-attachments/assets/d837bf2f-691c-4fa8-9558-429e65431f61" />
+<img width="834" height="722" alt="v0 2 136" src="https://github.com/user-attachments/assets/e5586bbd-8a80-4521-b13d-21d54850327f" />
 <img width="838" height="559" alt="NCViewer-01dd84fe4a2305f1-14908-1_vergleich" src="https://github.com/user-attachments/assets/732a89e2-aea6-4a6c-815f-20d1f156e20b" />
 
 
@@ -48,8 +48,7 @@ NCViewer ist Freeware und darf sowohl privat als auch gewerblich kostenlos verwe
 
 Dieses Repository dient ausschließlich der Veröffentlichung von Binärdateien. Der programmeigene Quellcode ist nicht öffentlich verfügbar.
 
-<img width="834" height="734" alt="capture_023_13122026_224922_optimiert" src="https://github.com/user-attachments/assets/44220c1a-da87-4658-824a-a6fc312c2b9d" />
-
+<img width="834" height="722" alt="v0 2 136_de" src="https://github.com/user-attachments/assets/dcb1b80d-97de-4cd6-b2f0-56b98b6cead8" />
 <img width="838" height="559" alt="NCViewer-01dd8536c62e183b-17816-1_optimiert" src="https://github.com/user-attachments/assets/0f0a6897-2064-4f1e-a969-d402c1266391" />
 
 
